@@ -10,6 +10,8 @@ The notebook uses the following CSV files:
 - `gender_development.csv`
 - `gender_inequality.csv`
 
+Datasets are not included in this repository.
+They can be downloaded from UNDP Human Development Data Center.
 
 ## Analysis Overview
 - Data cleaning (dropping / handling missing and inconsistent values)
